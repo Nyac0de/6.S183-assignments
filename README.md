@@ -1,6 +1,6 @@
 # MIT 6.S184 Assignments
 
-Private workspace for MIT 6.S183 assignments, projects, lecture notes, and resources.
+Private workspace for MIT 6.S184 assignments, projects, lecture notes, and resources.
 
 ## Workflow
 
