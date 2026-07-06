@@ -1,4 +1,4 @@
-# MIT 6.S183 Assignments
+# MIT 6.S184 Assignments
 
 Private workspace for MIT 6.S183 assignments, projects, lecture notes, and resources.
 
